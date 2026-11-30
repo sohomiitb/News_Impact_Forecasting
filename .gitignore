@@ -1,6 +1,0 @@
-__pycache__/
-.pytest_cache/
-paper/*.aux
-paper/*.log
-paper/*.xdv
-tectonic

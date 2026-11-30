@@ -1,9 +1,0 @@
-pandas
-numpy
-scipy
-scikit-learn
-statsmodels
-lightgbm
-vaderSentiment
-matplotlib
-pytest
