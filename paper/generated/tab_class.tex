@@ -1,0 +1,16 @@
+\begin{tabular}{llrrrrr}\toprule Stock & Model & Acc. & Bal.\ acc. & Macro-F1 & Weighted-F1 & F1 neg/neu/pos \\\midrule
+NVDA & Majority class & 0.809 & 0.333 & 0.298 & 0.724 & 0.00/0.89/0.00 \\
+NVDA & VADER sign rule & 0.326 & 0.314 & 0.241 & 0.397 & 0.07/0.45/0.20 \\
+NVDA & Logistic (technical) & 0.479 & 0.354 & 0.314 & 0.555 & 0.06/0.64/0.24 \\
+NVDA & Logistic (technical + sentiment) & 0.475 & 0.430 & 0.344 & 0.553 & 0.09/0.62/0.32 \\
+\midrule
+JPM & Majority class & 0.678 & 0.333 & 0.269 & 0.548 & 0.00/0.81/0.00 \\
+JPM & VADER sign rule & 0.254 & 0.300 & 0.241 & 0.271 & 0.20/0.30/0.22 \\
+JPM & Logistic (technical) & 0.326 & 0.343 & 0.290 & 0.357 & 0.14/0.41/0.32 \\
+JPM & Logistic (technical + sentiment) & 0.347 & 0.330 & 0.299 & 0.384 & 0.13/0.46/0.31 \\
+\midrule
+Pooled & Majority class & 0.744 & 0.333 & 0.284 & 0.634 & 0.00/0.85/0.00 \\
+Pooled & VADER sign rule & 0.290 & 0.308 & 0.245 & 0.332 & 0.14/0.38/0.21 \\
+Pooled & Logistic (technical) & 0.403 & 0.355 & 0.313 & 0.460 & 0.11/0.54/0.29 \\
+Pooled & Logistic (technical + sentiment) & 0.411 & 0.372 & 0.325 & 0.468 & 0.12/0.55/0.31 \\
+\bottomrule\end{tabular}
